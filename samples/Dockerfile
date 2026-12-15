@@ -10,7 +10,7 @@
 # NGX_TAG tracks the window stable tested by CI (see COMPATIBILITY.md):
 # the version-window CI job fails until it equals <stable>-alpine in
 # .github/nginx-versions.json, so bump both together.
-ARG NGX_TAG=1.30.8-alpine
+ARG NGX_TAG=1.30.9-alpine
 
 FROM nginx:${NGX_TAG} AS builder
 
